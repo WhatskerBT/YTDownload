@@ -1,0 +1,22 @@
+# Rust
+rust_core/target/
+**/*.rs.bk
+
+# Flutter / Dart
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.packages
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/windows/flutter/ephemeral/
+.pub-cache/
+
+# Bundled third-party binaries & installer output (downloaded via setup_bins.ps1 / built via build.ps1)
+bin/*.exe
+dist/
+
+# Runtime app state
+settings.json
+.tmp/
+*.log
+*.dmp
